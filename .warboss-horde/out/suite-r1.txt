@@ -1,0 +1,172 @@
+TAP version 13
+# Subtest: 5-step trace (5x5 all white)
+ok 1 - 5-step trace (5x5 all white)
+  ---
+  duration_ms: 1.6136
+  type: 'test'
+  ...
+# Subtest: Wrap (5x5 all white)
+ok 2 - Wrap (5x5 all white)
+  ---
+  duration_ms: 0.2212
+  type: 'test'
+  ...
+# Subtest: Highway periodicity (200x200 all white)
+ok 3 - Highway periodicity (200x200 all white)
+  ---
+  duration_ms: 1176.6444
+  type: 'test'
+  ...
+# Subtest: Purity
+ok 4 - Purity
+  ---
+  duration_ms: 0.3355
+  type: 'test'
+  ...
+# Subtest: Blinker (5x5, one step)
+ok 5 - Blinker (5x5, one step)
+  ---
+  duration_ms: 2.7907
+  type: 'test'
+  ...
+# Subtest: Wrap discriminator (3x3)
+ok 6 - Wrap discriminator (3x3)
+  ---
+  duration_ms: 0.3844
+  type: 'test'
+  ...
+# Subtest: Block still life (4x4)
+ok 7 - Block still life (4x4)
+  ---
+  duration_ms: 0.2416
+  type: 'test'
+  ...
+# Subtest: Purity
+ok 8 - Purity
+  ---
+  duration_ms: 0.4665
+  type: 'test'
+  ...
+# Subtest: Tick
+ok 9 - Tick
+  ---
+  duration_ms: 0.4088
+  type: 'test'
+  ...
+# Subtest: straight fall (3x3)
+ok 10 - straight fall (3x3)
+  ---
+  duration_ms: 2.6364
+  type: 'test'
+  ...
+# Subtest: parity tie-break (3x2)
+ok 11 - parity tie-break (3x2)
+  ---
+  duration_ms: 0.3521
+  type: 'test'
+  ...
+# Subtest: water lateral parity (3x1)
+ok 12 - water lateral parity (3x1)
+  ---
+  duration_ms: 1.2398
+  type: 'test'
+  ...
+# Subtest: single move per tick (3x1)
+ok 13 - single move per tick (3x1)
+  ---
+  duration_ms: 0.2755
+  type: 'test'
+  ...
+# Subtest: water prefers down over lateral (2x2)
+ok 14 - water prefers down over lateral (2x2)
+  ---
+  duration_ms: 0.2681
+  type: 'test'
+  ...
+# Subtest: wall blocks (3x2)
+ok 15 - wall blocks (3x2)
+  ---
+  duration_ms: 0.2627
+  type: 'test'
+  ...
+# Subtest: purity
+ok 16 - purity
+  ---
+  duration_ms: 0.4524
+  type: 'test'
+  ...
+# Subtest: lifeSeed: dims 64x64, exactly 5 live cells at the R-pentomino coords
+ok 17 - lifeSeed: dims 64x64, exactly 5 live cells at the R-pentomino coords
+  ---
+  duration_ms: 3.1499
+  type: 'test'
+  ...
+# Subtest: antSeed: dims 96x96, all cells 0, ant state
+ok 18 - antSeed: dims 96x96, all cells 0, ant state
+  ---
+  duration_ms: 1.9553
+  type: 'test'
+  ...
+# Subtest: sandSeed: dims 60x40, counts, spot-checks
+ok 19 - sandSeed: dims 60x40, counts, spot-checks
+  ---
+  duration_ms: 0.8811
+  type: 'test'
+  ...
+# Subtest: wireworldSeed: static shape (dims, one head, one tail, probe is wire)
+ok 20 - wireworldSeed: static shape (dims, one head, one tail, probe is wire)
+  ---
+  duration_ms: 0.6407
+  type: 'test'
+  ...
+# Subtest: wireworldSeed: clock never dies and the signal crosses the diode repeatedly
+ok 21 - wireworldSeed: clock never dies and the signal crosses the diode repeatedly
+  ---
+  duration_ms: 20.0663
+  type: 'test'
+  ...
+# Subtest: wireworldSeed: fresh-call purity
+ok 22 - wireworldSeed: fresh-call purity
+  ---
+  duration_ms: 0.6367
+  type: 'test'
+  ...
+# Subtest: Signal travels (1x5)
+ok 23 - Signal travels (1x5)
+  ---
+  duration_ms: 2.8978
+  type: 'test'
+  ...
+# Subtest: Three-head suppression (3x3)
+ok 24 - Three-head suppression (3x3)
+  ---
+  duration_ms: 0.4178
+  type: 'test'
+  ...
+# Subtest: Electron dies at wire end (1x6)
+ok 25 - Electron dies at wire end (1x6)
+  ---
+  duration_ms: 0.5273
+  type: 'test'
+  ...
+# Subtest: Purity
+ok 26 - Purity
+  ---
+  duration_ms: 1.1477
+  type: 'test'
+  ...
+# Subtest: Tick
+ok 27 - Tick
+  ---
+  duration_ms: 0.4946
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1265.9094

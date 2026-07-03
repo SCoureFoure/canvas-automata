@@ -1,0 +1,70 @@
+=== Command 1: annotate seeds ===
+annotated: agent-ad6aa87c6200ff138 green r1  [C:\Users\SCora\Documents\Repositories\.warboss-horde\verdicts.jsonl]
+Exit code: 0
+
+=== Command 2: annotate shell ===
+annotated: agent-a94478bd9be9f6fef green r1  [C:\Users\SCora\Documents\Repositories\.warboss-horde\verdicts.jsonl]
+Exit code: 0
+
+=== Command 3: annotate engine-life ===
+annotated: agent-a6700c94de09c6b57 green r1  [C:\Users\SCora\Documents\Repositories\.warboss-horde\verdicts.jsonl]
+Exit code: 0
+
+=== Command 4: annotate engine-sand ===
+annotated: agent-a55c5d15add4efe8b green r1  [C:\Users\SCora\Documents\Repositories\.warboss-horde\verdicts.jsonl]
+Exit code: 0
+
+=== Command 5: annotate engine-wireworld ===
+annotated: agent-a3b28cc90f7f0c305 green r1  [C:\Users\SCora\Documents\Repositories\.warboss-horde\verdicts.jsonl]
+Exit code: 0
+
+=== Command 6: annotate engine-ant ===
+annotated: agent-a123a074f6b90f910 green r1  [C:\Users\SCora\Documents\Repositories\.warboss-horde\verdicts.jsonl]
+Exit code: 0
+
+=== Command 7: summary ===
+warboss-horde ledger — C:\Users\SCora\Documents\Repositories\.warboss-horde\ledger.jsonl
+15 dispatches
+
+model                       dispatches        tokens    shadow_usd
+claude-fable-5                       3       8104883       partial
+claude-sonnet-5                      5        531988       $0.6106
+claude-haiku-4-5-20251001            7         93287       $0.0729
+TOTAL                               15       8730158~$13.7269 (partial)
+shadow_usd = API-equivalent price (a value-weighted yardstick, opportunity cost).
+  NOT cash on a Max/Pro subscription — there the real cost is TOKENS vs quota (below).
+  It only becomes money you pay if the call hits the pay-as-you-go API.
+
+tokens by tier (subscription cost — quota vs plan limits, not $)
+tier                tokens    tok%
+LOW                  93287      1%
+MID                 531988      6%
+untiered           8104883     93%
+HIGH (scarce-tier) tokens: 0 — 0% of all tokens.
+
+tier split (doer dispatches — the "do" band)
+tier          dispatches   disp%  shadow_usd
+LOW                    4     44%     $0.0486
+MID                    5     56%     $0.6106
+LOW-share: 44% of doer dispatches
+offload: 603427 do-band tokens ran below the top tier — scarce-tier (opus) quota the horde did NOT spend.
+
+runner band (verify/ops execution): 3 dispatches, 21848 tokens, $0.0243
+  each of these is a check that did NOT replay the orchestrator transcript.
+
+decide : do spend (shadow_usd — value-weighted, not subscription cash)
+  decide (orchestrator): ~$13.0433
+  do     (workers)     : $0.6835
+  ratio decide:do = 19.08 : 1
+
+verdict board (annotated doer dispatches)
+  annotated: 9/9   green: 9   red: 0
+  tries-per-green: 1.00
+Exit code: 0
+
+=== Command 8: dashboard ===
+dashboard: wrote C:\Users\SCora\Documents\Repositories\board.html (9 projects, 82 dispatches)
+Exit code: 0
+
+=== board.html existence check ===
+board.html was written successfully

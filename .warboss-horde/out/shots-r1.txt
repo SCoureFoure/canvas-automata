@@ -1,0 +1,8 @@
+7805 bytes written to file C:/Users/SCora/Documents/Repositories/canvas-automata/.warboss-horde/out/shot-life.png
+7100 bytes written to file C:/Users/SCora/Documents/Repositories/canvas-automata/.warboss-horde/out/shot-wireworld.png
+8552 bytes written to file C:/Users/SCora/Documents/Repositories/canvas-automata/.warboss-horde/out/shot-ant.png
+7154 bytes written to file C:/Users/SCora/Documents/Repositories/canvas-automata/.warboss-horde/out/shot-sand.png
+-rw-r--r-- 1 SCora 197609 8552 Jul  3 17:11 .warboss-horde/out/shot-ant.png
+-rw-r--r-- 1 SCora 197609 7805 Jul  3 17:11 .warboss-horde/out/shot-life.png
+-rw-r--r-- 1 SCora 197609 7154 Jul  3 17:12 .warboss-horde/out/shot-sand.png
+-rw-r--r-- 1 SCora 197609 7100 Jul  3 17:11 .warboss-horde/out/shot-wireworld.png
